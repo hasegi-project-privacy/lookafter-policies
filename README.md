@@ -11,6 +11,6 @@
 ## 운영자
 
 - Hasegi Inc. · 개발팀
-- 문의: hasegi.cs@gmail.com
+- 문의: cs@hasegi.net
 
 © 2026 Hasegi Inc.
